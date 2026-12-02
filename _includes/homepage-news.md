@@ -1,8 +1,8 @@
 ### 2026–2027
 
-* [Dec2026] 📰 Ming Li, Xiaoxue Lu, Jiayi Lyu, **Tingyi Cai**, Pietro Lio. “Rethinking Logit Energy for Graph OOD Detection: From Angle-Scale Geometry to Spectral Residuals” was accepted at **AAAI 2027**.
+* [Dec2026] 📰 M. Li, X. Lu, J. Lyu, **T. Cai**, P. Lio. “Rethinking Logit Energy for Graph OOD Detection: From Angle-Scale Geometry to Spectral Residuals” was accepted by AAAI 2027 (CCF-A / CORE A\*).
 
-* [Dec2026] 📰 Ming Li, Qiying Li, Jiayi Lyu, **Tingyi Cai**, Feilong Cao, Xiaosheng Zhuang. “Multiscale GNNs with Framelet-Based Cross-Environment Consistency for Graph OOD Generalization” was accepted at **AAAI 2027**.
+* [Dec2026] 📰 M. Li, Q. Li, J. Lyu, **T. Cai**, F. Cao, X. Zhuang. “Multiscale GNNs with Framelet-Based Cross-Environment Consistency for Graph OOD Generalization” was accepted by AAAI 2027 (CCF-A / CORE A\*).
 
 * [Nov2026] ☑️ We have updated [Out-of-Distribution Detection on Graphs: A Survey and its repository](https://github.com/ca1man-2022/Awesome-GOOD-Detection), covering the latest 68 papers and classifications.
 
