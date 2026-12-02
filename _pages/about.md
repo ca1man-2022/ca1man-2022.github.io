@@ -37,9 +37,9 @@ My research focuses on **reliable learning on graphs and hypergraphs**, includin
 
 ## Academic service
 
-**Conference reviewer:** NeurIPS, AAAI.
+**Conference reviewer:** NeurIPS, AAAI, WWW.
 
-**Journal reviewer:** IEEE Transactions on Systems, Man, and Cybernetics: Systems; Neural Networks; Applied Soft Computing; Frontiers in Artificial Intelligence; Frontiers in Robotics and AI (Robot Learning and Evolution).
+**Journal reviewer:** IEEE Transactions on Systems, Man, and Cybernetics: Systems; Pattern Recognization; Neural Networks; Applied Soft Computing; Frontiers in Artificial Intelligence; Frontiers in Robotics and AI (Robot Learning and Evolution).
 
 ## Elsewhere
 
