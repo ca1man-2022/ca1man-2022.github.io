@@ -1,5 +1,7 @@
 ### 2026–2027
 
+* [Dec2026] 📰 Two papers were accepted at **AAAI 2027**: [Rethinking Logit Energy for Graph OOD Detection: From Angle-Scale Geometry to Spectral Residuals](/publication/rethinking-logit-energy) and [Multiscale GNNs with Framelet-Based Cross-Environment Consistency for Graph OOD Generalization](/publication/multiscale-gnns-framelet).
+
 * [Nov2026] ☑️ We have updated [Out-of-Distribution Detection on Graphs: A Survey and its repository](https://github.com/ca1man-2022/Awesome-GOOD-Detection), covering the latest 68 papers and classifications.
 
 
