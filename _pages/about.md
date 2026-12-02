@@ -18,16 +18,7 @@ My research focuses on **reliable learning on graphs and hypergraphs**, includin
 
 [Publications](/publications/) · [Google Scholar](https://scholar.google.cz/citations?user=taYw6VsAAAAJ&hl=zh-CN) · [GitHub](https://github.com/ca1man-2022) · [中文简介](/chinese/)
 
-<nav class="section-nav" aria-label="On this page"><a href="#selected-publications">Selected research</a><a href="#news--milestones">News & milestones</a><a href="#academic-service">Academic service</a></nav>
-
-## Selected publications
-
-{% assign selected_papers = site.publications | where: "selected", true | sort: "date" | reverse %}
-{% for post in selected_papers %}
-  {% include publication-card.html %}
-{% endfor %}
-
-[All publications and survey](/publications/)
+<nav class="section-nav" aria-label="On this page"><a href="#news--milestones">News & milestones</a><a href="#academic-service">Academic service</a></nav>
 
 ## News & milestones
 
