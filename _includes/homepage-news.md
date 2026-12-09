@@ -6,9 +6,9 @@
 
 * [Nov2026] ☑️ We have updated [Out-of-Distribution Detection on Graphs: A Survey and its repository](https://github.com/ca1man-2022/Awesome-GOOD-Detection), covering the latest 68 papers and classifications.
 
-* [Oct2026] 😃 Awarded the **First Prize Academic Scholarship** (一等奖学金).
+* [Oct2026] 😃 Awarded the First Prize Academic Scholarship.
 
-* [Oct2026] 😃 Received the **Excellence Award for Academic Innovation** (学术创新优秀奖).
+* [Oct2026] 😃 Received the Excellence Award for Academic Innovation.
 
 
 ### 2025–2026 · Third year
@@ -25,7 +25,7 @@
 
 * [2026.01] 👣 Attended the AAAI-26 conference in EXPO, Singapore, and gave a poster presentation at the main venue.
 
-* [2025.12] 🚩 I was selected for the [Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST](https://kecaihui-tm-zz.cast.org.cn/specialPage/web?type=qtgc).
+* [2025.12] 🚩 I was selected for the [Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST](https://kecaihui-tm-zz.cast.org.cn/specialPage/web?type=qtgc)（中国科协青年科技人才培育工程博士生专项计划）.
 
 * [2025.11] 📰 **T. Cai,** Y. Jiang, M. Li, C. Huang, Y. Fang, C. Gao, Z. Zheng. [HyperGOOD: Towards Out-of-Distribution Detection in Hypergraphs](https://ojs.aaai.org/index.php/AAAI/article/view/39064) was accepted by AAAI 2026 (CCF-A / CORE A\*).
 
